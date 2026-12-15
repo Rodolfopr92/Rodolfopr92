@@ -2,10 +2,10 @@
   "identity": {
     "name": "Rodolfo P. Rodrigues",
     "username": "Rodolfopr92",
-    "eyebrow": "SYSTEMS \u00b7 OPERATIONS \u00b7 INTELLIGENCE",
+    "eyebrow": "SYSTEMS · OPERATIONS · INTELLIGENCE",
     "roles": [
       "BUSINESS SYSTEMS ARCHITECT",
-      "FULL-STACK AI DEVELOPER"
+      "APPLIED AI & SYSTEMS ENGINEERING"
     ],
     "domains": [
       "FINANCE",
@@ -14,7 +14,7 @@
       "INTERACTIVE WORLDS"
     ],
     "tagline": "I design systems where business logic, data authority, AI, security, and interface meet.",
-    "location": "Florian\u00f3polis, Brazil"
+    "location": "Florianópolis, Brazil"
   },
   "theme": {
     "background": "#08080d",

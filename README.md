@@ -1,8 +1,8 @@
-<img alt="Rodolfo P. Rodrigues" src="./assets/generated/github/hero-dark.png" width="100%">
+<img alt="Rodolfo P. Rodrigues" src="./assets/hero-dark.svg" width="100%">
 
-<p align="center"><strong>Business Systems Architect · Full-Stack AI Developer</strong></p>
+<p align="center"><strong>Business Systems Architect · Applied AI &amp; Systems Engineering</strong></p>
 
-<p align="center">I turn operational problems into inspectable software for finance, inventory, AI workloads, and interactive worlds.</p>
+<p align="center">I design inspectable software around operational problems, connecting business logic, data, financial controls, inventory, and applied AI.</p>
 
 <p align="center">
   <a href="https://rodolfopr92.github.io/rodolfo-portfolio/">Portfolio</a> ·
@@ -17,7 +17,7 @@
   <a href="https://github.com/Rodolfopr92/thequietledger"><img alt="THE QUIET LEDGER" src="./assets/generated/projects/quiet-ledger.png" width="49%"></a>
 </p>
 
-- **CHRONOS**: A standalone runtime governor that controls workload admission, queueing, cancellation, and resource observability.
+- **CHRONOS**: A Rust runtime governor for operational reliability under constrained resources: bounded workload admission, cancellation, and resource observability. [Native execution and verification (development draft)](https://github.com/Rodolfopr92/chronos-runtime-governor/pull/1).
 - **THE QUIET LEDGER**: A browser RPG set in New York in 2018, built around a modular city map, game services, and a governed art-production pipeline.
 
 ## Public portfolio code composition
@@ -30,7 +30,7 @@
 
 ## How I work
 
-I began with operations and business problems rather than a preferred framework. I map the decisions, evidence, authority, and failure points first; the stack comes second.
+I begin with operations and business problems rather than a preferred framework. I map decisions, evidence, authority, and failure points first; the stack comes second. I use AI-assisted development alongside source review, reproducible tests, and measured engineering trade-offs.
 
 <p align="center"><img alt="Frontend to backend architecture boundary" src="./assets/generated/github/architecture-boundary.png" width="100%"></p>
 

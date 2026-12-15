@@ -2,18 +2,18 @@
   {
     "id": "chronos-runtime-governor",
     "title": "CHRONOS",
-    "subtitle": "RUST RUNTIME GOVERNOR \u00b7 BACKPRESSURE \u00b7 OBSERVABILITY",
+    "subtitle": "RUST RUNTIME GOVERNOR · BACKPRESSURE · OBSERVABILITY",
     "letter": "C",
     "icon": "chronos",
     "url": "https://github.com/Rodolfopr92/chronos-runtime-governor",
-    "description": "A standalone runtime governor that controls workload admission, queueing, cancellation, and resource observability.",
+    "description": "A Rust runtime governor for operational reliability under constrained resources: bounded workload admission, cancellation, and resource observability. [Native execution and verification (development draft)](https://github.com/Rodolfopr92/chronos-runtime-governor/pull/1).",
     "profileVisible": true,
     "profileOrder": 1
   },
   {
     "id": "quiet-ledger",
     "title": "THE QUIET LEDGER",
-    "subtitle": "MODULAR BROWSER RPG \u00b7 NEW YORK 2018",
+    "subtitle": "MODULAR BROWSER RPG · NEW YORK 2018",
     "letter": "Q",
     "url": "https://github.com/Rodolfopr92/thequietledger",
     "description": "A browser RPG set in New York in 2018, built around a modular city map, game services, and a governed art-production pipeline.",

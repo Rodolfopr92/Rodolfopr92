@@ -487,7 +487,7 @@ def build_instagram(brand: dict, display: Path, serif: Path, tech: Path) -> Imag
 
 def build_readme(brand: dict, systems: list[dict]) -> str:
     identity = brand["identity"]
-    hero = "./assets/generated/github/hero-motion.gif" if brand["motion"]["enabled"] else "./assets/generated/github/hero-dark.png"
+    hero = "./assets/generated/github/hero-motion.gif" if brand["motion"]["enabled"] else "./assets/hero-dark.svg"
     visible = sorted(
         [system for system in systems if system.get("profileVisible", False)],
         key=lambda system: system.get("profileOrder", 999),
@@ -514,9 +514,9 @@ def build_readme(brand: dict, systems: list[dict]) -> str:
 
     return f"""<img alt="{identity["name"]}" src="{hero}" width="100%">
 
-<p align="center"><strong>Business Systems Architect · Full-Stack AI Developer</strong></p>
+<p align="center"><strong>Business Systems Architect · Applied AI &amp; Systems Engineering</strong></p>
 
-<p align="center">I turn operational problems into inspectable software for finance, inventory, AI workloads, and interactive worlds.</p>
+<p align="center">I design inspectable software around operational problems, connecting business logic, data, financial controls, inventory, and applied AI.</p>
 
 <p align="center">
   <a href="{brand["links"]["portfolio"]}">Portfolio</a> ·
@@ -540,7 +540,7 @@ def build_readme(brand: dict, systems: list[dict]) -> str:
 
 ## How I work
 
-I began with operations and business problems rather than a preferred framework. I map the decisions, evidence, authority, and failure points first; the stack comes second.
+I begin with operations and business problems rather than a preferred framework. I map decisions, evidence, authority, and failure points first; the stack comes second. I use AI-assisted development alongside source review, reproducible tests, and measured engineering trade-offs.
 
 <p align="center"><img alt="Frontend to backend architecture boundary" src="./assets/generated/github/architecture-boundary.png" width="100%"></p>
 
