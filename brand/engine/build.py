@@ -516,7 +516,7 @@ def build_readme(brand: dict, systems: list[dict]) -> str:
 
 <p align="center"><strong>Business Systems Architect · Applied AI &amp; Systems Engineering</strong></p>
 
-<p align="center">I study Administration at UFSC and develop software for finance, inventory and business operations.</p>
+<p align="center">I build software for finance, inventory and business operations. Currently studying Business Administration at UFSC.</p>
 
 <p align="center">
   <a href="{brand["links"]["portfolio"]}">Portfolio</a> ·
@@ -549,6 +549,8 @@ I start with the problem, work out what the software needs to do, and choose the
 <p align="center">
   <img alt="Animated loop from business modelling through governance, observation, and improvement" src="./assets/generated/github/decision-system-loop.gif" width="100%">
 </p>
+
+Open to collaboration on business systems and applied AI projects.
 """
 
 
