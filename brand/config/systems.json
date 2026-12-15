@@ -6,7 +6,7 @@
     "letter": "C",
     "icon": "chronos",
     "url": "https://github.com/Rodolfopr92/chronos-runtime-governor",
-    "description": "A Rust runtime governor for operational reliability under constrained resources: bounded workload admission, cancellation, and resource observability. [Native execution and verification (development draft)](https://github.com/Rodolfopr92/chronos-runtime-governor/pull/1).",
+    "description": "A Rust runtime governor for workload scheduling, cancellation and resource monitoring. [Development and tests](https://github.com/Rodolfopr92/chronos-runtime-governor/pull/1).",
     "profileVisible": true,
     "profileOrder": 1
   },
@@ -16,7 +16,7 @@
     "subtitle": "MODULAR BROWSER RPG · NEW YORK 2018",
     "letter": "Q",
     "url": "https://github.com/Rodolfopr92/thequietledger",
-    "description": "A browser RPG set in New York in 2018, built around a modular city map, game services, and a governed art-production pipeline.",
+    "description": "A browser RPG set in New York in 2018, with an interactive city map and modular game systems.",
     "profileVisible": true,
     "icon": "quiet-ledger",
     "profileOrder": 2

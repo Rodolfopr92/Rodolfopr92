@@ -516,7 +516,7 @@ def build_readme(brand: dict, systems: list[dict]) -> str:
 
 <p align="center"><strong>Business Systems Architect · Applied AI &amp; Systems Engineering</strong></p>
 
-<p align="center">I design inspectable software around operational problems, connecting business logic, data, financial controls, inventory, and applied AI.</p>
+<p align="center">I study Administration at UFSC and develop software for finance, inventory and business operations.</p>
 
 <p align="center">
   <a href="{brand["links"]["portfolio"]}">Portfolio</a> ·
@@ -524,35 +524,31 @@ def build_readme(brand: dict, systems: list[dict]) -> str:
   {identity["location"]}
 </p>
 
-## Selected public systems
+## Projects
 
 {card_gallery}
 
 {description_list}
 
-## Public portfolio code composition
+## Languages
 
 <p align="center">
   <img alt="Automatically updated programming-language composition across public repositories" src="./assets/generated/profile/languages.svg" width="100%">
 </p>
 
-<sub>Calculated from GitHub Linguist language bytes across selected public, non-fork repositories. This describes the visible portfolio, not personal proficiency.</sub>
+<sub>Language breakdown of selected public repositories, not a measure of proficiency.</sub>
 
 ## How I work
 
-I begin with operations and business problems rather than a preferred framework. I map decisions, evidence, authority, and failure points first; the stack comes second. I use AI-assisted development alongside source review, reproducible tests, and measured engineering trade-offs.
+I start with the problem, work out what the software needs to do, and choose the tools from there. I use AI to help with development and tests to check the results.
 
 <p align="center"><img alt="Frontend to backend architecture boundary" src="./assets/generated/github/architecture-boundary.png" width="100%"></p>
 
-## Decision-system loop
+## Development process
 
 <p align="center">
   <img alt="Animated loop from business modelling through governance, observation, and improvement" src="./assets/generated/github/decision-system-loop.gif" width="100%">
 </p>
-
-## Current direction
-
-I am turning private architectural work into focused public showcases and commercial products while continuing development of **The Quiet Ledger**.
 """
 
 
